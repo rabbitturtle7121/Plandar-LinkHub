@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>App Redirect</title>
+  <script>
+    const ua = navigator.userAgent.toLowerCase();
+
+    if (ua.includes("iphone") || ua.includes("ipad")) {
+      window.location.href = "https://apps.apple.com/app/id6761319245";
+    } else {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.rabbitturtle.plandar";
+    }
+  </script>
+</head>
+<body>
+  <p>読み込み中...</p>
+</body>
+</html>
