@@ -2,7 +2,12 @@
 <html>
 <head>
   <meta charset="UTF-8">
-  <title>App Redirect</title>
+  <title>Plandar Redirect</title>
+    <!-- Google Analytics -->
+  <script async
+    src="https://www.googletagmanager.com/gtag/js?id=G-0SP2D9GNGZ">
+  </script>
+
   <script>
     const ua = navigator.userAgent.toLowerCase();
 
@@ -11,9 +16,13 @@
     } else {
       window.location.href = "https://play.google.com/store/apps/details?id=com.rabbitturtle.plandar";
     }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-XXXXXXXXXX');
   </script>
 </head>
 <body>
-  <p>読み込み中...</p>
+  <p>Redirecting...</p>
 </body>
 </html>
