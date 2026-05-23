@@ -3,27 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <title>Plandar Redirect</title>
-    <!-- Google Analytics -->
-  <script async
-    src="https://www.googletagmanager.com/gtag/js?id=G-0SP2D9GNGZ">
-  </script>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0SP2D9GNGZ"></script>
 
   <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+    gtag('config', 'G-0SP2D9GNGZ');
+
     const ua = navigator.userAgent.toLowerCase();
     const iosUrl = 'https://apps.apple.com/app/id6761319245';
     const androidUrl = 'https://play.google.com/store/apps/details?id=com.rabbitturtle.plandar';
 
     setTimeout(() => {
-      if (ua.includes("iphone") || ua.includes("ipad")) {
+      if (ua.includes('iphone') || ua.includes('ipad')) {
         location.href = iosUrl;
       } else {
         location.href = androidUrl;
       }
-    }, 300);
-
-    gtag('js', new Date());
-
-    gtag('config', 'G-0SP2D9GNGZ');
+    }, 500);
   </script>
 </head>
 <body>
